@@ -1,0 +1,12 @@
+{
+  "name": "studyhub-cucumber-tests",
+  "version": "1.0.0",
+  "description": "BDD CucumberJS tests for StudyHub (Log in and Manage tasks)",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0"
+  }
+}
